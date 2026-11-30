@@ -1,1 +1,1 @@
-// Buena suerte ! Espero que se te encianda la "bombilla"!
+// Recupera la bombilla, escucha el clic y cambia su apariencia.
